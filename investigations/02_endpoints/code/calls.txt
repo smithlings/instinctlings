@@ -1,0 +1,13 @@
+Live system, Monday 14 to Sunday 20 December 2026.
+What nobody asked for is not in here.
+
+calls  request                      asked by          when
+10080  GET /health                  uptime-check      every minute
+ 2016  GET /v1/tools                ScreenBox/2.1     every 5 minutes
+  655  GET /tools/{number}          browsers          all the time
+  412  GET /tools                   browsers          all the time
+   61  GET /members                 browsers          Tue, Thu, Sat
+   38  POST /loans                  browsers          Tue, Thu, Sat
+   35  GET /loans/{number}/return   browsers, phones  Tue, Thu, Sat
+    7  GET /reminders/send          curl/8.5.0        every day at 7:00
+    3  GET /password/reset          browsers

@@ -1,0 +1,7 @@
+The page for the tables: my own notes
+
+- Shows all names, with the number of each. A tap on "is here" marks a runner.
+- Asks the website for the list each time. Without internet it stays empty.
+- Only opens for people with a login of their own, because of the birthdays.
+  There are two so far: Nour and me.
+- A new login takes me five minutes.
