@@ -48,8 +48,8 @@ func prose(t *testing.T, file string) string {
 // TestLogTellsOneStory checks what the way back in the texts rests on.
 func TestLogTellsOneStory(t *testing.T) {
 	lines := logLines(t)
-	if want := fmt.Sprintf("%d,%03d lines", len(lines)/1000, len(lines)%1000); !strings.Contains(prose(t, "01_request.md"), want) || !strings.Contains(read(t, "../README.md"), want) {
-		t.Errorf("the request and the README should say %s", want)
+	if want := fmt.Sprintf("%d,%03d lines", len(lines)/1000, len(lines)%1000); !strings.Contains(prose(t, "01_request.md"), want) || !strings.Contains(read(t, "../guides/pieces.md"), want) {
+		t.Errorf("the request and guides/pieces.md should say %s", want)
 	}
 	for i := 1; i < len(lines); i++ {
 		if lines[i][:19] < lines[i-1][:19] {
