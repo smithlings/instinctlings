@@ -17,8 +17,7 @@ a good story is not yet a reason to write back "it is only the average". There
 may be something in her team that did become slower. Both can be true at the
 same time.
 
-An AI wrote down how one can find out, without knowing anything about
-bicycles:
+This is how one can find out, without knowing anything about bicycles:
 
 > An average is a number about a group. So I first asked: which group? The
 > mails of September, and the mails of October. Are these the same kinds of

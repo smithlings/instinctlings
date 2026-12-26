@@ -15,8 +15,8 @@ just what it says.
 ## What is invented
 
 The museum, the city, all people, the five packages and their weak places, all
-numbers, the house. The answers were written by an AI. The five lines add up
-to 40, and `go test ./cases` checks that.
+numbers, the house. The five lines add up to 40, and `go test ./cases` checks
+that.
 
 No package is named, because a real one would be out of date soon, and
 somebody could take the "no" for it as advice.

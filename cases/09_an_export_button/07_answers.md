@@ -1,6 +1,6 @@
 # Three answers that do not agree
 
-An AI wrote them. None is marked as the best one.
+None of them is marked as the best one.
 
 **A. The export button, just as he has asked.**
 Ten more lines, and from next Monday on he needs five minutes instead of

@@ -4,7 +4,7 @@ First, what you did not ask about:
 
 {{not asked 02_gate_first_look}}
 
-An AI wrote the three answers. None of them is marked as the best one.
+None of the three answers is marked as the best one.
 
 **A. Ignore capital letters. Join nothing.**
 Keep every address as it was typed. Compare without capitals when somebody

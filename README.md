@@ -41,6 +41,10 @@ from there.
   contributors
 - [Sources](CREDITS.md)
 
+## LLM assistance
+
+This project was made with the help of LLMs.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).

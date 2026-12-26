@@ -4,10 +4,9 @@ First, what you did not ask about:
 
 {{not asked 02_gate_first_look}}
 
-An AI wrote the answers. None is marked as the best one. All three begin with
-two questions that cost a minute each. To Tom: "What did you promise the
-marketplace for the first of March?" And to the marketplace: "What can you
-check already?"
+None of the answers is marked as the best one. All three begin with two
+questions that cost a minute each. To Tom: "What did you promise the marketplace
+for the first of March?" And to the marketplace: "What can you check already?"
 
 **A. Standard Webhooks for all, with two kinds of keys.**
 Each shop gets a secret of its own. The marketplace checks with the public

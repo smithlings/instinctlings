@@ -13,8 +13,8 @@ In parts 6 and 7 there is nothing to do.
 
 ## What is invented
 
-The concert house, all people, the mail company with its limit of two keys,
-all times and numbers. The texts were written by an AI.
+The concert house, all people, the mail company with its limit of two keys, all
+times and numbers.
 
 The program is the same on each run. `go test ./labs` plays the four ways of
 part 5 and compares them with the table. It is written in Go only, because

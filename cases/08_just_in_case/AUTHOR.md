@@ -14,8 +14,8 @@ a repair is quicker. In parts 8 and 9 Jonas' second message is simply right.
 ## What is invented
 
 The ferry company, the machines, `fares_b`, all people, the office house. The
-answers were written by an AI. The eight machines and the four fields follow
-what happened at Knight Capital, and part 7 says so.
+eight machines and the four fields follow what happened at Knight Capital, and
+part 7 says so.
 
 ## Sources and when they were checked
 

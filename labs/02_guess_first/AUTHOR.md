@@ -14,8 +14,7 @@ Without it the lab would teach distrust of every look.
 
 ## What is invented
 
-The parcel shop, Nadia, Nils, the prices, the care home. The explanations were
-written by an AI.
+The parcel shop, Nadia, Nils, the prices, the care home.
 
 The program is the same in four languages. `go test ./labs` runs all four, as
 shipped, with the lines of part 3, and with both repairs. The first repair is

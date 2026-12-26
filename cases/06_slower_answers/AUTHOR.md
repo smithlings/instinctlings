@@ -16,7 +16,7 @@ deceive.
 ## What is invented
 
 The bicycle company, Olga, all her numbers, the two companies, the swimming
-school. The notes in part 4 and the answers in part 6 were written by an AI.
+school.
 
 The numbers fit together. September: 1000 mails, 8940 minutes, 8.9 on average,
 149 hours. October: 460 mails, 6980 minutes, 15.2 on average, 116 hours. The

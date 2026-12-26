@@ -1,6 +1,6 @@
 # He repaired it by looking
 
-An AI wrote this explanation and what follows. Without the log you see this:
+Without the log you see this:
 
 <!-- test: cp go/main.go keep.txt -->
 <!-- test: sed -i.bak 's|// \([ABC]\)$|say("\1", b)|' go/main.go -->

@@ -4,7 +4,7 @@ What you did not ask:
 
 {{not asked 02_gate_first_look}}
 
-An AI wrote the answers. None is marked as the best one.
+None of the answers is marked as the best one.
 
 **A. Write it new. Kai and the 365 nights are part of it.**
 Lena gets her three weeks. She first goes to Kai with the print-out. The new

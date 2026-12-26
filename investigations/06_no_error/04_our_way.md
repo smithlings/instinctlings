@@ -1,8 +1,8 @@
 # How we would go
 
-An AI wrote this, and it is one way. The commands have been run on these
-files. With an editor, open the file and look for the row that begins with 12.
-On Windows, use the editor or Git Bash.
+This is one way. The commands have been run on these files. With an editor, open
+the file and look for the row that begins with 12. On Windows, use the editor or
+Git Bash.
 
 **1. What do we know for certain?** The two ends. On the bill it is wrong. At
 the meter it is right, there is a photo with 21. What the meter showed at the

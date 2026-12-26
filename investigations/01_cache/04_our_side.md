@@ -1,7 +1,6 @@
 # Some of our side
 
-An AI wrote this page. Hold it against yours. If the two do not agree, open
-the source.
+Hold this page against yours. If the two do not agree, open the source.
 
 **What it is.** A copy, in a place that is quicker to reach than the original.
 It helps when the same thing is asked for again before the copy is too old.

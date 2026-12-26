@@ -16,9 +16,9 @@ back and forth, or when all steps can be looked at in one go, as here.
 
 ## What is invented
 
-The house, the people, the meters and the price. The answers were written by
-an AI. The program itself is not shown. That it puts row beside row is a
-conclusion from the files: all 24 rows fit it. Hence "seems to" in part 4.
+The house, the people, the meters and the price. The program itself is not
+shown. That it puts row beside row is a conclusion from the files: all 24 rows
+fit it. Hence "seems to" in part 4.
 
 The tests make the files again from the readings, count the wrong bills, and
 run the commands in the texts.

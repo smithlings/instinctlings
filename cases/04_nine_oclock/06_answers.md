@@ -1,7 +1,5 @@
 # Three answers
 
-An AI wrote them.
-
 **A. Yes for 1 and 4. The others keep what was meant.**
 Payments and mails are moments that are over. UTC is right for them, tonight.
 A tour keeps "9:00" and the place, `Asia/Almaty`. A birthday keeps only the

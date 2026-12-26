@@ -15,8 +15,7 @@ When nothing has a waiting time. Then one can begin anywhere.
 
 ## What is invented
 
-The club, the people, the plan, the mails and the notes. The answers were
-written by an AI.
+The club, the people, the plan, the mails and the notes.
 
 In the files: the form has to arrive today, on Monday, because of the three
 working days, and the plan has the internet under Thursday, without a word

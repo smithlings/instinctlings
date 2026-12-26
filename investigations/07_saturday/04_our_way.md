@@ -1,6 +1,6 @@
 # How we would go
 
-An AI wrote this, and it is one way.
+This is one way.
 
 **Saturday, 9:00.** A runner says his name at one of six tables. A helper
 finds it on the tablet, taps on "is here", and gives him his number.

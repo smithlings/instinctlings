@@ -81,7 +81,6 @@ that we would take. For such a piece:
 - A piece does not speak of another one. The order may change.
 - Read every source yourself and note the day. What you could not open is left
   out, or marked. What is invented is called invented.
-- Say so when an AI wrote an answer. Do not call it an expert.
 - Simple words and short sentences. Give a person a name and something to
   lose.
 - Output of a command in a lab is copied from a real run. A block that starts

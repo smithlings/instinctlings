@@ -14,8 +14,7 @@ right.
 
 ## What is invented
 
-The soup kitchen, all people, the evening, the village hall. The explanations
-were written by an AI.
+The soup kitchen, all people, the evening, the village hall.
 
 `code/main.go` plays the evening minute by minute, without chance. The kitchen
 fills two bowls a minute. A guest who has waited for 30 minutes goes home.

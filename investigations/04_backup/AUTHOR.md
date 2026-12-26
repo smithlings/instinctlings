@@ -13,10 +13,10 @@ sentence beside the cross says how it is.
 
 ## What is invented
 
-Samira, her office, Pavel, the customer, the form. The answer was written by
-an AI. From 3 November to 22 December it is 49 days: more than 30, fewer than
-93, and fewer than the 55 that an administrator has at Google. So it depends
-on the kind of account, and the text does not say which one the office has.
+Samira, her office, Pavel, the customer, the form. From 3 November to 22
+December it is 49 days: more than 30, fewer than 93, and fewer than the 55 that
+an administrator has at Google. So it depends on the kind of account, and the
+text does not say which one the office has.
 
 ## Sources and when they were checked
 

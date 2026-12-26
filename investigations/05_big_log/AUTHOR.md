@@ -27,8 +27,8 @@ In the log: the cause is line 6755, once. Loud and only a consequence: the
 barrier, the cameras. Tempting: the update in line 12155, ruled out by the 17
 cards after it. Frightening and harmless: CRITICAL, every night at 03:30.
 
-"How we would go" was written by an AI that knew the end. Somebody who does
-not know it will need longer.
+"How we would go" was written with the end known. Somebody who does not know it
+will need longer.
 
 ## Sources and when they were checked
 

@@ -13,9 +13,9 @@ missing.
 
 ## What is invented
 
-The library, all people, the list, the two mails and the call. The answers
-were written by an AI. The key in the last line of the list is there to be
-noticed. The docx is right here: nobody in this piece is wrong.
+The library, all people, the list, the two mails and the call. The key in the
+last line of the list is there to be noticed. The docx is right here: nobody in
+this piece is wrong.
 
 `code/endpoints.md` is the same file as in `investigations/02_endpoints`. A
 test compares them.

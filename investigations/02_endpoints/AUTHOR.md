@@ -12,12 +12,11 @@ reading.
 
 ## What is invented
 
-The library, all people, the list, the calls and the answers. The answers to
-Ruta were written by an AI. What is hidden in the files: 5 and 8 change
-something although they are GET; the test system names the live database and
-its mail is on; 2 is in use; 10 is only used in January; 7 is harmless; 6
-holds personal data; the key stands in the list. Part 4 says "ten places":
-these are the ten points of part 5, and a test counts them.
+The library, all people, the list, the calls and the answers. What is hidden in
+the files: 5 and 8 change something although they are GET; the test system names
+the live database and its mail is on; 2 is in use; 10 is only used in January; 7
+is harmless; 6 holds personal data; the key stands in the list. Part 4 says "ten
+places": these are the ten points of part 5, and a test counts them.
 
 A check every five minutes makes 2016 calls in a week, one every minute 10080.
 

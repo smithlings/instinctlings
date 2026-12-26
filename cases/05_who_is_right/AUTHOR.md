@@ -14,8 +14,7 @@ and when it happened once for a known reason. The last part says so.
 ## What is invented
 
 The newspaper, the payment company and its promises, all people, the log. The
-three answers were written by an AI. The promises are like those of Stripe:
-three days, no order, sometimes twice.
+promises are like those of Stripe: three days, no order, sometimes twice.
 
 The dates fit together. The payment of 9 August, 06:00, is tried until 12
 August, 06:00. The server answers again at noon on that day.

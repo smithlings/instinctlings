@@ -1,6 +1,6 @@
 # Some of our side
 
-An AI wrote this page. It has seen the same files as you.
+This page uses the same files that you have seen.
 
 **What it is.** One thing that you can ask a program for over the network: a
 method such as GET, and an address. To Ruta: "a counter with a number on it,

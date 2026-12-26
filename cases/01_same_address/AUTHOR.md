@@ -14,8 +14,7 @@ request is small and clear. The last part says so.
 
 ## What is invented
 
-The school, Mara, all numbers, the Kleins and the Webers, the library. The
-notes in part 5 and the answers in part 7 were written by an AI.
+The school, Mara, all numbers, the Kleins and the Webers, the library.
 
 ## Sources and when they were checked
 

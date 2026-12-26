@@ -3,7 +3,7 @@
 They agree on number 4: today. A new version of photo-size, or no photos until
 there is one. And look whether somebody has already used it. Number 2 you have
 looked up by now: small-server answers only your own computer, and no website
-that is open in your browser. On the rest they differ. An AI wrote both.
+that is open in your browser. On the rest they differ.
 
 **A. Repair one, explain 39.**
 Henrike writes: "We have looked at all 40. One was dangerous, and we have

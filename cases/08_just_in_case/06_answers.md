@@ -1,6 +1,6 @@
 # Three answers that do not agree
 
-An AI wrote them. None is marked as the best one.
+None of them is marked as the best one.
 
 **A. First throw out, then build in.**
 This week, a version goes onto all machines from which the printer test and

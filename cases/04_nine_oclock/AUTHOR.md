@@ -14,8 +14,7 @@ of that kind. Pia is simply right about them.
 
 ## What is invented
 
-The guide office, Pia, the customer, the tables, the recipes. The answers were
-written by an AI.
+The guide office, Pia, the customer, the tables, the recipes.
 
 The change of the clocks is real. `go test ./cases` calculates the times of
 parts 3 and 4 with the time zone data that comes with Go: 9:00 in Almaty with

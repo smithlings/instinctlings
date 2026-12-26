@@ -15,9 +15,9 @@ in a way: answer A builds just what he wants.
 
 ## What is invented
 
-Everything: the shelter, Omar, Bruno, Dr Weiss, the law, the lamp. The answers
-were written by an AI. We looked for a true story with a source and found only
-examples that others had invented as well. The case says so on its first page.
+Everything: the shelter, Omar, Bruno, Dr Weiss, the law, the lamp. We looked for
+a true story with a source and found only examples that others had invented as
+well. The case says so on its first page.
 
 ## Sources and when they were checked
 

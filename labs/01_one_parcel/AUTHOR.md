@@ -13,7 +13,7 @@ there is only one station.
 ## What is invented
 
 The shop, the parcel firm, all people, the program with its six stations, the
-school. The explanations were written by an AI.
+school.
 
 `code/main.go` is in Go only, because nobody has to read it. The learner
 chooses the names and addresses. `go test ./labs` plays the examples of the

@@ -1,6 +1,6 @@
 # wait_minutes: take it out
 
-An AI wrote this verdict and the next two. Compare the reasons with yours.
+Compare the reasons with yours, here and in the next two parts.
 
 ```
 $ git log --format="%as %an: %s%n%n%b" -S wait_minutes

@@ -15,7 +15,6 @@ so.
 ## What is invented
 
 The garden shops, all people, the whole history, the till programs, the tap.
-The verdicts in parts 5 to 7 were written by an AI.
 
 There are no four programming languages here. The strange lines are
 settings, so that nobody has to know a language for a question about history.

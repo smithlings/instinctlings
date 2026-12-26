@@ -4,9 +4,9 @@ At work nobody gives you six pairs. Mara writes three lines, and "same
 address" looks like something that everybody understands. You cannot search
 for a problem that you have never heard of.
 
-Here is how somebody could have come across it without knowing much about
-email. An AI wrote these notes for the case. They are not from a real person,
-and the wrong turn is in there because it is a common one.
+Here is how somebody could have come across it without knowing much about email.
+The notes are not from a real person, and the wrong turn is in there because it
+is a common one.
 
 > **Minute 1.** Unique index, easy. I tried it on a copy of the database. It
 > worked at once, without an error. Then I counted again, and all 41 pairs

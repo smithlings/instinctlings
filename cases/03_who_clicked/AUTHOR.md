@@ -16,8 +16,8 @@ same wish a second time sounds just as good.
 
 ## What is invented
 
-The food bank, all people, the log, the playground. The answer was written by
-an AI. There is only one, because we found no other that we could defend.
+The food bank, all people, the log, the playground. There is only one answer,
+because we found no other that we could defend.
 
 ## Sources and when they were checked
 

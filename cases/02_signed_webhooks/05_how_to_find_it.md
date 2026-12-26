@@ -1,7 +1,7 @@
 # How would you have found this at work?
 
 Tom's message has a number in it, RFC 9421, and that makes it sound finished.
-An AI wrote these notes. They are not from a real person.
+These notes are not from a real person.
 
 > **Minute 1.** An official standard, and Tom has even looked it up. I wanted
 > to write "yes, Monday". Then I tried to say what I would do on Monday at

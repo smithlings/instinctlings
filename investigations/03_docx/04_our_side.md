@@ -1,6 +1,6 @@
 # Some of our side
 
-An AI wrote this page. Your ways may be better ones.
+Your ways may be better ones.
 
 **By hand.** Copy the table into the word processor and make it look nice. For
 eleven lines that is ten minutes, we guess. The tenth time is when a line gets

@@ -14,8 +14,7 @@ written down, and when nobody wants the result any more. Lena's second message
 
 ## What is invented
 
-The fire brigade, the program, all people and numbers, the allotment club. The
-answers were written by an AI.
+The fire brigade, the program, all people and numbers, the allotment club.
 
 The nights add up: 341 and 24 are 365; 3, 19 and 2 are 24; 14 and 5 are 19.
 `go test ./cases` checks that.

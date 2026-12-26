@@ -15,9 +15,8 @@ drill 10, the customs office.
 
 ## What is invented
 
-The lockers, all people, the newsletter, the 64 receivers, the extension and
-the mail of its makers, the contract, the choir. The notes in part 5 and the
-answers in part 7 were written by an AI.
+The lockers, all people, the newsletter, the 64 receivers, the extension and the
+mail of its makers, the contract, the choir.
 
 ## Sources and when they were checked
 

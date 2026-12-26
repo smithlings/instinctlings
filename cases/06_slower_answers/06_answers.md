@@ -13,7 +13,7 @@ But Olga blamed the page because it came on the same day. And "something else"
 is a group as well, perhaps with other mails in it than before. So read ten of
 them, or ask Olga's people what takes so long. Both take a quarter of an hour.
 
-An AI wrote the three answers. None is marked as the best one.
+None of the three answers is marked as the best one.
 
 **A. Keep the page, and put the field back into the form.**
 On Friday, Olga shows two numbers next to the average: the hours of the team,

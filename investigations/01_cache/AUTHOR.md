@@ -14,9 +14,8 @@ think about, or nothing to throw away.
 ## What is invented
 
 Filip, his shop, the four times, the 800 games and the number of people. 300
-people in an hour are five in a minute: enough for a copy of the front page
-that lives for a minute, and not for one of a single game. The answer to Filip
-was written by an AI.
+people in an hour are five in a minute: enough for a copy of the front page that
+lives for a minute, and not for one of a single game.
 
 ## Sources and when they were checked
 

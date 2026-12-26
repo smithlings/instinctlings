@@ -8,10 +8,9 @@ were told at once                      -      82       0       0
 stood outside, nobody saw them         -       0      82     211
 ```
 
-An AI wrote this explanation. We have invented how many come, how fast the
-kitchen is, and that people give up after half an hour. With other numbers,
-the table looks different. What the three programs do with number 41 stays the
-same.
+We have invented how many come, how fast the kitchen is, and that people give up
+after half an hour. With other numbers, the table looks different. What the
+three programs do with number 41 stays the same.
 
 **A limit does not cook more soup.** With 40 or without, there are 225 bowls,
 because the kitchen can fill two in a minute. What changes is who learns when

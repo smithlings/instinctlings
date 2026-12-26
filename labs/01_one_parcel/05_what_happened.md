@@ -1,7 +1,5 @@
 # A semicolon
 
-An AI wrote this explanation.
-
 The night file puts a semicolon between two fields. In "Hafenstr. 5; back
 yard" there is one, too. So the line has five fields instead of four. The
 parcel firm leaves out such lines and puts them into a report, which lies on

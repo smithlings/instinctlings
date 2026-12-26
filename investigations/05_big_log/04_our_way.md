@@ -1,9 +1,9 @@
 # How we would go
 
-An AI wrote this, and it is one way. If yours was shorter, keep yours. All
-commands have been run on this file, in the folder in which it lies. A number
-at the beginning is the number of the line. On Windows, use Git Bash, or the
-way with an editor in part 6.
+This is one way. If yours was shorter, keep yours. All commands have been run on
+this file, in the folder in which it lies. A number at the beginning is the
+number of the line. On Windows, use Git Bash, or the way with an editor in
+part 6.
 
 **1. The end.** When was the first card refused?
 

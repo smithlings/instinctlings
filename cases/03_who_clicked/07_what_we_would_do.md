@@ -1,8 +1,8 @@
 # This time we have only one answer
 
-An AI wrote it. We found no second one that is as simple. If you have another
-one, ask it two things: what happens when a program opens every link? And can
-Ms Aydin still leave without a password?
+We found no second one that is as simple. If you have another one, ask it two
+things: what happens when a program opens every link? And can Ms Aydin still
+leave without a password?
 
 **A page with one button.** The link opens a page that asks: "Do you want no
 more mails about shifts?" Only the button takes somebody off the list. Opening

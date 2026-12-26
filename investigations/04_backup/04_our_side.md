@@ -1,7 +1,5 @@
 # Some of our side
 
-An AI wrote this page.
-
 **What it is.** A second copy that stays as it was when the first one changes,
 and from which somebody can get a file back. Those are our words. You will
 find stricter ones.

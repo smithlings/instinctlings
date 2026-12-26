@@ -4,12 +4,12 @@ What you did not ask:
 
 {{not asked 02_gate_first_look}}
 
-An AI wrote the answers, and none is marked as the best one. All three begin
-in the same way today: ask the payment company once for the status of all
-readers and compare. That takes an hour, and then you know how many Okafors
-there are who did not call. (One can also ask whether it sends the lost
-messages again.) Leave out Ruth's 40. For the payment company they do not
-exist, and a careless comparison would shut them all out.
+None of the answers is marked as the best one. All three begin in the same way
+today: ask the payment company once for the status of all readers and compare.
+That takes an hour, and then you know how many Okafors there are who did not
+call. (One can also ask whether it sends the lost messages again.) Leave out
+Ruth's 40. For the payment company they do not exist, and a careless comparison
+would shut them all out.
 
 **A. A message only says "go and look".**
 When one arrives, ask the payment company how it is now, and write that down.
