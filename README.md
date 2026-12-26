@@ -33,6 +33,9 @@ day, and then with the next piece.
 The first four pieces are the short way: together they are about 6,700 words
 to read. If you only ever do these, that is fine.
 
+> I had some problems with go as I personally felt that the tooling options for some of the cases didn't mix well
+> I may end up revisting some exercises and worse case scenario, rebuild this.
+
 ## What there is
 
 `start` offers the pieces in this order. A lab is a case with something to
@@ -145,10 +148,6 @@ folder another name.
 
 - It sees that you wrote something. It cannot tell a good answer from a bad
   one, and gives no points.
-- An AI wrote all of it, also the notes and the answers that you compare yours
-  with. No experienced developer has checked them yet, so disagree with them.
-  What they say about the real world comes from sources that are linked next
-  to it, and what is invented says so.
 - These cases cannot show whether you notice more afterwards. Your own work
   will.
 - It does not teach a language or a tool.
