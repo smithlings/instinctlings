@@ -16,49 +16,49 @@ the case too.
 
 ## The order, and why
 
-1. **The request**, as it would arrive: short, friendly, and wrong or unclear
+1. The request, as it would arrive: short, friendly, and wrong or unclear
    in a way that is easy to miss. Do not hint that something is missing.
-2. **A first look**, before any help. The learner needs an answer to compare
+2. A first look, before any help. The learner needs an answer to compare
    with later, also if it is "nothing".
-3. **Something they find out themselves.** Let them be wrong about a small
+3. Something they find out themselves. Let them be wrong about a small
    thing before you explain it.
-4. **How somebody could have noticed**, without knowing the subject.
-5. **The decision.** "First I find out ..." counts as one.
-6. **Answers that do not agree**, each with its price and the fact that would
+4. How somebody could have noticed, without knowing the subject.
+5. The decision. "First I find out ..." counts as one.
+6. Answers that do not agree, each with its price and the fact that would
    change its mind. Reasons come before any outcome.
-7. **What really happened somewhere**, with a source.
-8. **A second request from far away.** If both look alike, the learner only
-   sees that they look alike.
-9. **The idea in one or two sentences, and when it is wrong.**
+7. What really happened somewhere, with a source.
+8. A second request from far away. It must not look like the first one.
+9. The idea in one or two sentences, and when it is wrong.
 
-A lab has the same bones, with something to run in place of 3.
+A lab has the same parts, with something to run in place of 3.
 
 ## An investigation
 
 It is for a word that everybody uses, such as cache or backup. The learner
 finds out what is behind it, for one person who has asked.
 
-1. **The request**, with the few facts that one needs.
-2. **Before you look.** What would I answer now, and what is this thing? The
+1. The request, with the few facts that one needs.
+2. Before you look. What would I answer now, and what is this thing? The
    last page puts that beside the later words.
-3. **Go and look.** Three or four words to search for and one hint where to
+3. Go and look. Three or four words to search for and one hint where to
    begin. No list of links, or the learner only reads what we chose.
-4. **Some of our side**, with sources that you have read yourself. It says who
+4. Some of our side, with sources that you have read yourself. It says who
    wrote it, and leaves room for what the learner has found.
-5. **A real program of his own choice**, held against the same request.
-6. **Side by side.** First his words from before and after, then what we would
+5. A real program of their own choice, held against the same request.
+6. Side by side. First their words from before and after, then what we would
    write, what it costs, and what would change our mind.
 
-Nobody can check whether he looked. So do not test it, and say that openly.
+The runner cannot check whether they looked. Do not test it, and say so.
 
 Two of them go another way, from a result back to its cause (`05_big_log`,
 `06_no_error`), and `07_saturday` goes back from a goal to today. There, 3 to
-5 are files to search, his own way back, and then ours, with the wrong turns
+5 are files to search, their own way back, and then ours, with the wrong turns
 that we would take. For such a piece:
 
 - Exactly one explanation fits everything, and somebody who does not know the
   program can find it.
-- The loudest line is not the cause. A line in the file rules out what tempts.
+- The most obvious line is not the cause, and another line in the file rules it
+  out.
 - A big file is made by a small program with a fixed seed, in `tools/`. A test
   compares both, and looks up every number and command in the texts.
 - Nothing before the last gate gives the cause away. A test looks for the
@@ -99,5 +99,4 @@ that we would take. For such a piece:
 - Every fact has a source in `CREDITS.md`, with a date.
 - `verify` and `go test ./...` pass.
 
-What only a learner can show is whether they ask the question the next time.
-Ask them a few weeks later.
+A few weeks later, ask a learner whether they have asked the question since.
