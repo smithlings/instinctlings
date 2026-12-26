@@ -1,0 +1,5 @@
+[
+  {"number": 7, "name": "Drill, large", "free": false},
+  {"number": 12, "name": "Ladder, 4 m", "free": true},
+  {"number": 31, "name": "Tile cutter", "free": true}
+]

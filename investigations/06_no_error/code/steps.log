@@ -1,0 +1,6 @@
+2026-07-01 09:12  note     new meters in all flats. 101 to 124 are now 1 to 24
+2026-10-01 06:00  read     ok   24 rows
+2026-10-01 06:01  used     ok   24 rows, 834 m3
+2026-10-01 06:02  flats    ok   24 rows, 834 m3
+2026-10-01 06:03  bills    ok   24 rows, 834 m3, 3502.80 euros
+2026-10-01 06:04  letters  ok   24 sent
